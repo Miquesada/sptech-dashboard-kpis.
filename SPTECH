@@ -1,0 +1,5 @@
+src/: componentes y módulos.
+public/: logotipo y recursos.
+package.json: dependencias.
+index.html: entrada de la aplicación.
+vite.config.ts: configuración.
