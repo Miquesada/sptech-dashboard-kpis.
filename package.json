@@ -1,7 +1,7 @@
 {
   "name": "sptech-dashboard-kpis",
+  "version": "1.1.0",
   "private": true,
-  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  },
+  "devDependencies": {
     "vite": "^6.0.0"
   }
 }
