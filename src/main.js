@@ -1,5 +1,11 @@
 import "./style.css";
+import { supabase } from "./supabase.js";
 
+import {
+  iniciarSesion,
+  cerrarSesion,
+  obtenerUsuario
+} from "./login.js";
 const app = document.getElementById("app");
 
 const indicadores = [
