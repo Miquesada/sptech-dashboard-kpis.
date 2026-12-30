@@ -1,5 +1,5 @@
 {
-  "name": "sptech-dashboard-kpis.",
+  "name": "sptech-dashboard-kpis",
   "compatibility_date": "2026-12-30",
   "assets": {
     "directory": "./dist"
